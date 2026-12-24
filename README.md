@@ -1,7 +1,9 @@
 # 📡 AI-Morse-Trainer (ESP8266 / Wemos D1 Mini)
 
 Ein kompakter, KI-gestützter Morse-Trainer auf Basis des **Wemos D1 Mini**. Das Gerät kombiniert klassisches Morse-Training (mit deutschen Silben-Merkwörtern und dauerhaftem Score-Verlauf) mit dynamischen, KI-generierten Textübungen und direktem Feedback auf einem 0,97" OLED-Display – unterstützt durch akustische (Piezo-Buzzer) und visuelle (WS2812B LEDs) Signale.
-
+ 
+ <img src="media/PXL_20261224_204508127.jpg" width="560" alt="Testaufbau"> 
+ 
 ---
 
 ## 📖 Projektübersicht
