@@ -1,0 +1,16 @@
+# Persönliche Zugangsdaten & API-Keys schützen
+**/config.h
+
+# Arduino & PlatformIO Build-Artefakte
+build/
+*.bin
+*.elf
+*.hex
+*.map
+.pio/
+.vscode/
+
+# Betriebssystem-Dateien
+.DS_Store
+Thumbs.db
+desktop.ini
